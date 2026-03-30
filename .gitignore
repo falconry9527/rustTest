@@ -1,0 +1,21 @@
+# Repo-level ignore for build artifacts and local caches
+
+# Rust
+target/
+backend/target/
+backend/.cargo/
+.cargo/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+
+# Local JS/TS caches (from npm config in this repo)
+.npm/
+
+# Env files (if you add them locally)
+.env
+.env.*
+
